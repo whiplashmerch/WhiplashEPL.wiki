@@ -1,5 +1,7 @@
 ### If you're trying to re-install a fresh copy, it may be helpful to make sure all traces of the old app have been removed first. Here's how:
 
+##### (note: you may see multiple copies of the app during steps 2&3. remove all of them)
+
 1. Remove preferences.
     1. open terminal (`⌘-space`, then start typing **term…**)
     1. at the prompt, paste: `rm ~/Library/Preferences/com.whiplash.WhiplashEPL.plist`
